@@ -11,4 +11,6 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py
 
 ## Badges
 
-[![make.fun](https://make.fun/badge/competition/news-image-20261204)](https://make.fun/bounty/news-image-20261204) [![make.fun](https://make.fun/badge/entry/akunpolosan191933-netizen/news-image-20261204)](https://github.com/akunpolosan191933-netizen/news-image-20261204) [![make.fun](https://make.fun/badge/account/crisp-ibis-50)](https://make.fun/u/crisp-ibis-50)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/akunpolosan191933-netizen/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/akunpolosan191933-netizen/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
